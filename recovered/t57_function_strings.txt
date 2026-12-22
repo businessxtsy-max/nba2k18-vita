@@ -1,0 +1,2441 @@
+81000075 size 186
+    ERROR, line 
+810001ab size 100
+    basic_string: construction from null is not valid
+81000243 size 252
+    Error: 
+     got 
+810006ef size 74
+    not enough space for format expansion (Please submit full bug report at https://gcc.gnu.org/bugs/):\n    
+81000a35 size 1074
+    ux0:data/nba2k18/log.txt
+    patched %s at 0x%x\n
+    140 MB
+    FAILED
+    ux0:data/nba2k18
+    NBA 2K18 Vita loader starting\n
+    kubridge
+    ur0:/data/libshacccg.suprx
+    ux0:data/nba2k18/libnba2k18_clean_opt.so
+    ux0:data/nba2k18/libgnustl_shared.so
+    large-allocation arena: %s\n
+    before loading game code
+    gnustl
+    game
+    global heap alloc size (32 MB)
+    heap growth minimum (movcc -> nop)
+    global heap add size (32 MB)
+    game data heap size (20 MB)
+    after loading game code
+    Running static constructors\n
+    Initializing vitaGL\n
+    ux0:data/nba2k18/shader_cache2
+    after vitaGL setup
+    _Z15get_global_heapv
+    phycont RAM
+    video RAM
+    after growing the game heap
+81000dc3 size 8
+    patch skipped (%s): found 0x%08x at 0x%x, expected 0x%08x\n
+    kubridge.skprx is not installed.\nAdd it under *KERNEL in ux0:tai/config.txt.
+    ur0:/data/external/libshacccg.suprx
+    libshacccg.suprx is not installed.
+    ux0:data/nba2k18/libnba2k18_clean_opt.so
+    Missing %s.\nCopy it from lib/armeabi-v7a in your APK.
+    ux0:data/nba2k18/libgnustl_shared.so
+    Could not load %s
+    game data heap size (20 MB)
+    get_global_heap not found; game heap not grown\n
+81001043 size 332
+    GLIBCXX_TUNABLES
+    obj_size
+    obj_count
+    glibcxx.eh_pool
+81001339 size 76
+    log_writer
+81001559 size 228
+    ux0:data/nba2k18/log.txt
+8100163d size 278
+    [%s] unresolved: %s\n
+    [%s] %d unresolved strong symbols\n
+81001759 size 110
+    game_heap_extra
+    could not reserve %d MB of %s for the game heap (0x%08x)\n
+    added %d MB of %s to the game heap at %p\n
+810017c9 size 56
+    Free memory %s: RAM %d MB, video RAM %d MB, phycont %d MB\n
+81001801 size 78
+    patch skipped (%s): found 0x%08x at 0x%x, expected 0x%08x\n
+    patched %s at 0x%x\n
+81001851 size 132
+    FATAL: %s\n
+810019bd size 1402
+    rx_block
+    rw_block
+    .dynamic
+    .dynstr
+    .dynsym
+    .rel.dyn
+    .rel.plt
+    .init_array
+    .hash
+81001f39 size 184
+    Error unknown relocation type %x\n
+81002411 size 346
+    ux0:
+    ur0:
+    app0:
+    uma0:
+    %s%s
+    ux0:data/nba2k18/%s
+81002571 size 44
+    [android %d] %s: %s\n
+8100259d size 72
+    [android %d] %s: %s\n
+810025e5 size 26
+    Assertion failed: %s\n%s:%d (%s)
+81002601 size 14
+    Game called abort()
+81002611 size 24
+    Game called exit(%d)\n
+81002639 size 164
+    4.4.2
+    PS Vita
+    Sony
+    armeabi-v7a
+    ro.build.version.sdk
+    ro.build.version.release
+    ro.product.model
+    ro.product.manufacturer
+    ro.product.cpu.abi
+810026dd size 14
+    Stack smashing detected
+810026ed size 74
+    FAIL
+    fopen(%s, %s) -> %s\n
+810027f1 size 52
+    perror: %s: %s\n
+810028b9 size 68
+    %.*s
+81002901 size 48
+    remove(%s) = %d\n
+81002931 size 60
+    unlink(%s) = %d\n
+810029a9 size 294
+    rename(%s -> %s) = %d\n
+81002b29 size 154
+    pipe
+81002bc9 size 176
+    open(%s, 0x%x) -> %d\n
+81002da5 size 284
+    %.*s
+81002f0d size 216
+    override
+    stat(%s) = %d\n
+810030b1 size 120
+    FAIL
+    opendir(%s) -> %s\n
+81003129 size 170
+    %s/%s
+    readdir(%s) -> %s (type %d)\n
+81003839 size 132
+    [sleep] usleep(%u ms) from game+0x%x\n
+810038bd size 342
+    [sleep] nanosleep %u ms (asked %u) from game+0x%x\n
+81003acd size 372
+    (unnamed)
+    ux0:data/nba2k18/affinity.txt
+    [affinity] no affinity.txt, scheduler default\n
+    %63s %x
+    [affinity] loaded %d rules, default %x\n
+    [affinity] %s -> %x (%x)\n
+81003d4d size 142
+    pthread_create(%p) -> %d\n
+81003f0d size 10
+    offline
+81003f3d size 98
+    gnustl
+    dlopen(%s)\n
+    (null)
+    nba2k18
+81003fa1 size 168
+    getauxval
+    dlsym: missing %s\n
+81004051 size 628
+    looper
+    ux0:data/nba2k18/sdcard
+    ux0:data/nba2k18/files
+    ux0:data/nba2k18/cache
+    ux0:data/nba2k18/proc
+    ux0:data/nba2k18/proc/cpuinfo
+    ux0:data/nba2k18/ext
+    ux0:data/nba2k18/ext/files
+    ux0:data/nba2k18/sys
+    ux0:data/nba2k18/sys/devices
+    ux0:data/nba2k18/sys/devices/system
+    ux0:data/nba2k18/sys/devices/system/cpu
+    ux0:data/nba2k18/sys/devices/system/cpu/present
+    ux0:data/nba2k18/sys/devices/system/cpu/possible
+81004355 size 594
+    borrowed
+    FAILED even with
+    big malloc(%u KB) from %p (game+0x%x)\n
+      stack[%d] game+0x%x\n
+      stack[%d] wide "%s"\n
+      stack[%d] "%s"\n
+      newlib: largest free block %u MB, %u MB free in total, %u MB in use, sbrk top %p\n
+    malloc
+    %s(%u KB): C heap full, %s vitaGL memory\n
+810045a9 size 122
+    borrowed
+    FAILED even with
+    %s(%u KB): C heap full, %s vitaGL memory\n
+    calloc
+81004625 size 112
+    borrowed
+    FAILED even with
+    %s(%u KB): C heap full, %s vitaGL memory\n
+    memalign
+81004697 size 88
+    FAILED even with
+    %s(%u KB): C heap full, %s vitaGL memory\n
+    realloc
+810046f9 size 140
+    [%s] kernel helper pointers fixed: %d (unhandled: %d)\n
+810047e5 size 240
+    one shader compile has run for 15 minutes
+    main loop stopped for 15s
+    no new frames for 30s
+    log writes stopped for 25s (heartbeat should log every 10s)
+81004d11 size 9708
+    watchdog
+    watchdog thread: create 0x%08x, start 0x%08x\n
+81004ead size 4
+    [input] defensive assist %s (controller 1 now %d%%)\n
+    ux0:data/nba2k18/remote.txt
+    %15s %d %d %d
+    progsrc
+    skiptag
+    press
+    [remote] %d commands loaded\n
+    [remote] axis mode %d\n
+    [remote] skipping draws %d..%d\n
+    [remote] TV flag forced to %d\n
+    [remote] option %d = %d (1 shadow skip, 2 texture shrink)\n
+    [remote] profiling %s\n
+    [remote] L button mode %d\n
+    [remote] green timing = %d\n
+    [remote] skip offscreen draws = %d\n
+    [remote] deliberate crash for a thread dump\n
+    [remote] done %c %d %d\n
+    GlobalData_IsTvController
+    [input] TV controller flag at %p\n
+    [input] controller teams before: %d %d %d %d\n
+    [input] controller teams after: %d %d\n
+    [input] TV controller flag is now %d\n
+81005f05 size 4
+    uploads so far: %u DXT, %u ETC->DXT at load, %u ETC left, %u other\n
+    C heap: %u MB in use, %u MB free; big arena %u MB used (peak %u), largest free %u MB\n
+    [prof] %u frames, per frame: %u ms total, %u draws (%u us in draw calls), %u KB buffer uploads (%u us), swap w
+     %s(+0x%x)=%u%%
+    [prof] cpu:%s\n
+    [prof] GL calls from other threads: %u\n
+    [prof] per s: timedwait %u (instant timeout %u), yield %u, usleep %u, nanosleep %u, clock id0 %u id1 %u id4 %u
+    [prof] sleeps: asked %u ms/s, slept %u ms/s; by render %u/s, by VCMain %u/s\n
+    [prof] blocked in cond_wait: render %u ms/s, VCMain %u ms/s\n
+    [prof] ETC->DXT transcoding: %u ms in 10 s, longest %u ms\n
+    [prof] player draw passes in 10 s: %u %u %u %u shadow=%u %u %u %u\n
+810063e7 size 2
+     (none above 3%)
+    watchdog
+    watchdog: priority 64 refused (0x%08x), using 0x10000100 - 30\n
+    [input] pause menu: card %d\n
+    [input] tap at %d,%d\n
+    [remote] skipping draws whose shader name contains "%s"\n
+    stick
+    wait
+    shot
+    crash
+    axmode
+    skipfbo
+    green
+    lmode
+    [prof] shader constants: %u sent, %u skipped as unchanged (per 10 s)\n
+    [prof] textures shrunk: %u (%u KB of video memory saved)\n
+    [prof] vitaGL ran out of memory %u times (total %u)\n
+     %s %uus/f (%u/f)
+    [prof] render fns:%s\n
+    [prof] texture marker lookups: %u per frame, %u probes each on average\n
+     %s %uus/f x%u
+    [prof] top GL:%s\n
+     fb%d %dx%d (mask 0x%x) %uus/f x%u
+    [prof] clears:%s\n
+    [prof] gxm per frame: finish %uus x%u, beginScene %uus x%u, endScene %uus x%u, notifWait %uus x%u\n
+    [prof] gxm2 per frame: reserveVU %uus x%u, reserveFU %uus x%u, draw %uus x%u, setVP %uus x%u, setFP %uus x%u, 
+    [prof] inside glClear per frame: scene_reset %uus, rest %uus\n
+    [prof] scene_reset per frame: endScene part %uus, end+splash+pool %uus, begin part %uus, viewport part %uus\n
+    [prof] offscreen draws %u/f (skipping %d)\n
+    [video] crowd %d player %d reflection %d sideline %d shadow %d stadium %d frontend %d crowd2d %d preslight %d 
+    heartbeat %llus: %d frames drawn, RAM free %d MB, vitaGL free: RAM %d MB, video RAM %d MB; %u pool borrows\n
+    [input] pushed key/stick/touch %u/%u/%u, taken %u, finished %u/%u/%u, handled %u/%u/%u, dropped %u, queued %d\
+    [input] gamepad axes 1-6 (x100): %d %d %d %d %d %d\n
+    [input] slot %d: attached %d held 0x%x axes(x100) %d %d %d %d\n
+    [input] game side: PushEvent %u, device updates %u (held in %u), port polls %u, device init %u, overflow %u\n
+8100733d size 4
+    prof
+    dump
+    skip
+810074ad size 186
+    [input] key %d %s -> handled %d\n
+81007599 size 136
+    [input] getAxisValue(axis %d, ptr %u) = %d/100\n
+81007629 size 38
+    ALooper_addFd(fd=0x%x, ident=%d)\n
+81007651 size 42
+    AInputQueue_attachLooper(ident=%d)\n
+810077b9 size 164
+    FAIL
+    ux0:data/nba2k18/assets/%s
+    AAssetManager_open(%s) -> %s\n
+810078c9 size 68
+    ux0:data/nba2k18/assets/%s
+8100798d size 538
+    /sdcard/Android/obb/com.t2ksports.nba2k18and
+    active
+    not found
+    inputq
+    /data/data/com.t2ksports.nba2k18and/files
+    /sdcard/Android/data/com.t2ksports.nba2k18and/files
+    JNI_OnLoad
+    Calling JNI_OnLoad\n
+    ANativeActivity_onCreate
+    ANativeActivity_onCreate not found in the game library.
+    Calling ANativeActivity_onCreate\n
+    onStart\n
+    onResume\n
+    onInputQueueCreated\n
+    onNativeWindowCreated\n
+    onWindowFocusChanged\n
+    Java_com_t2ksports_vclibrary_util_vcbootbridge_nativeInitMainThreadCallback
+    Java_com_t2ksports_vclibrary_util_vcbootbridge_nativeMainThreadUpdate
+    Calling nativeInitMainThreadCallback\n
+    Main thread pump %s\n
+    Startup sequence sent; feeding input\n
+81007bb9 size 114
+    Enable
+    Disable
+    [state] gl%s(0x%x)\n
+81007c2d size 222
+    ux0:data/nba2k18/shot.tmp
+    ux0:data/nba2k18/shot.raw
+81007df1 size 150
+    vitaGL ran out of shader slots (%u real shaders)\n
+81007e89 size 868
+    vertex
+    fragment
+    compiling shader %u on thread 0x%x (%s, %u bytes)\n
+    compiled shader %u (%u ms)\n
+    ux0:data/nba2k18/shaders
+    ux0:data/nba2k18/shaders/s%u.glsl
+    ux0:data/nba2k18/gxp/%08x%08x.gxp
+    ux0:data/nba2k18/shaders/failed_%u.glsl
+    SHADER %u FAILED to compile (%d ok / %d failed so far): %s\n
+81008369 size 140
+    varying 
+    varying highp float vgl_ncz;\n
+81008835 size 1966
+    varying 
+    #version 300
+    samplerCube
+    uniform
+    layout
+    location
+    out 
+    attribute 
+    #version
+    #define %s gl_FragColor 
+    #define %s gl_FragData[%d] 
+    flat 
+    centroid 
+    smooth 
+810090c9 size 238
+    gl_lock
+81009231 size 576
+    ux0:data/nba2k18/glyphs.raw
+    [texcache] tex %d upload 256x256 RGBA: %u visible pixels, %u non-black, from game+0x%x\n
+    [fbo] empty texture %d: %dx%d ifmt 0x%x fmt 0x%x type 0x%x level %d\n
+810095b1 size 184
+    [net]   %s %08x writes %u first op %u tgt %x off %u len %u frame %u w %08x %08x %08x %08x\n
+    [net]   %s %08x last op %u tgt %x off %u len %u frame %u w %08x %08x %08x %08x\n
+    [net]   %s %08x: no writes seen\n
+81009761 size 364
+    [netsrc] BufferData tgt %x size %d src %p buf %08x lr %p w %08x %08x %08x %08x %08x %08x %08x %08x\n
+    ux0:data/nba2k18/netsrc_%x_%d_%p.bin
+8100996d size 2954
+     (none over 1 ms)
+     %s=%u
+    [hitch] %u ms frame at %us: swap %u draw %u upload %u io %u ms (%u KB, %u opens) transcode %u ms, draws %u; th
+    [hitch]   render thread yield/sleep by caller:%s\n
+    [hitch]   shader programs linked/restored: %u (%u ms)\n
+81009f7b size 2
+    ux0:data/nba2k18/shot.raw
+    ux0:data/nba2k18/shot_game_%05d.raw
+    ux0:data/nba2k18/shot_%05d.raw
+    [draw] end of dump (%d draws)\n
+    [hitch]   render thread waited: cond %u ms, sleep (all threads) %u ms, gl lock %u ms, heap lock (all) %u ms\n
+    frame %d\n
+8100a539 size 126
+    glGenVertexArrays
+    glBindVertexArray
+    glDeleteVertexArrays
+8100a5bd size 44
+    eglGetProcAddress: missing %s\n
+8100a5f9 size 156
+    out of virtual shader IDs\n
+8100a695 size 94
+    ux0:data/nba2k18/zfix.txt
+    [zfix] depth-range fix %s\n
+8100a6f5 size 110
+    /shaders/environment/
+    /shaders/crowd/
+8100a765 size 174
+    vgl_fmain0
+    void main ()
+    void vgl_fmain0 ()
+    \nvoid main ()\n{\n  if (vgl_ncz < 0.0) discard;\n  vgl_fmain0 ();\n}\n
+    void vgl_fmain0
+8100a815 size 224
+    void main ()
+    \nvoid main ()\n{\n  vgl_main0 ();\n  gl_Position.z = (gl_Position.z + gl_Position.w) * 0.5;\n  vgl_ncz = gl_P
+    \nvoid main ()\n{\n  vgl_main0 ();\n  gl_Position.z = (gl_Position.z + gl_Position.w) * 0.5;\n}\n
+    vgl_main0
+    void vgl_main0 ()
+    void vgl_main0
+8100a94d size 1318
+    vertex
+    fragment
+    ux0:data/nba2k18/zfix.txt
+    [zfix] depth-range fix %s\n
+    ux0:data/nba2k18/shader_override/%08x%08x.glsl
+    [shader] %u replaced by override %08x%08x\n
+    ux0:data/nba2k18/shader_lite.txt
+    [shader] lite mode %s\n
+    texture2DProj (SpotLight
+    vec4(0.0, 0.0, 0.0, 0.0)
+    [shader] %u: lite, %d spotlight lookups removed\n
+    Font_Shrink
+    pos_1_5 = vsin_POSITION0;
+     pos_1_5.w = 1.0;
+    [shader] %u: Font_Shrink position w forced to 1\n
+    Converted shader %u from GLSL ES 3.00 to 1.00 (%s)\n
+8100ae75 size 564
+    ux0:data/nba2k18/progcache.pak
+    [pak] can't open %s (0x%x)\n
+    ux0:data/nba2k18/progcache
+    ux0:data/nba2k18/progcache/%s
+    [pak] %d programs in pack (%u KB), %d migrated from the old folder, %u ms\n
+8100b3a9 size 3254
+    ux0:data/nba2k18/zfix.txt
+    [zfix] depth-range fix %s\n
+    vgl_main0
+    ux0:data/nba2k18/progsrc
+    ux0:data/nba2k18/precompile_current.txt
+    ux0:data/nba2k18/precompile_skip.txt
+    [precompile] %s hung or crashed last boot: skipping it from now on\n
+    [precompile] %d sources on the skip list\n
+    ux0:data/nba2k18/zfix3h_scan.txt
+    [precompile] zfix: all %d sources already checked, skipping\n
+    [precompile] zfix: checked %d of %d sources (%u s)\n
+    ux0:data/nba2k18/progsrc/%s
+    ux0:data/nba2k18/progcache/%.16s.bin
+    %u %u
+    %u %47s\n
+    [precompile] zfix: %d programs rebuilt so far (%u s)\n
+    [precompile] %.16s (vertex %u, fragment %u bytes)\n
+    [precompile] zfix: %d rebuilt, %d sources whose key didn't match (skipped)\n
+    [precompile] %d programs compiled and cached, %d failed (%u s)\n
+8100c061 size 2150
+    vgl_main0
+    ux0:data/nba2k18/progsrc
+    ux0:data/nba2k18/progcache/%08x%08x.bin
+    ShadowToTexture
+    program %u restored from cache (%d so far)\n
+    ux0:data/nba2k18/progsrc/%08x%08x.txt
+    %u %s\n
+    Skipping link of program %u: shader %u failed to compile\n
+    Linked program %u (%d programs, %d shaders ok, %d failed)\n
+8100c8d1 size 1688
+     (from card cache)
+    [tex] #%d %dx%d fmt 0x%x lvl %d size %d data %p dxt %d\n
+    DXT upload %dx%d fmt 0x%x level %d size %d (expect %d) data %p\n
+    DXT upload rejected (size mismatch)\n
+    ux0:data/nba2k18/txcache/%08x%08x.dxt
+    ux0:data/nba2k18/txcache
+    [tex] slow transcode: %dx%d fmt 0x%x level %d took %u ms%s\n
+    compressed upload %dx%d fmt 0x%x level %d size %d data %p\n
+8100d039 size 64
+    vitaGL ran out of program slots\n
+8100d155 size 254
+    Diffuse
+    Fade
+    Alpha
+    Opacity
+    Intensit
+8100d26d size 82
+    [uniform] program %u: "%s" not found\n
+8100d335 size 182
+    [draw] %d uniforms%s\n
+8100d3ed size 2030
+     u%d:%d(%dx%d f 0x%x)
+     u%d:%d
+    [fontdiag] f%d prog %u fbo %u mode %d n %d%s blend %d %x/%x a %x/%x eq %x mask %d%d%d%d depth %d func %x w %d 
+    [fontdiag]   %s (loc %d) = %.3f %.3f %.3f %.3f\n
+     a%d:%dx%x%s
+    [draw] %d tag %s zfix %d\n
+    [draw] %d state poff %d mask %d%d%d%d\n
+    [draw] %d rt tex %u vp %dx%d key %08x%08x fbo %u prog %d (vs %u fs %u) mode %d n %d tex %d (%dx%d f 0x%x) dept
+8100dbe5 size 1180
+    net.fx
+    [net] draw n %d type 0x%x idx %p ebo %d min %u max %u:%s\n
+    [net]   a%d size %d stride %d buf %d ptr %p\n
+8100df7f size 2
+    [net]     v%u %.2f %.2f %.2f\n
+8100e1e9 size 230
+    ux0:data/nba2k18/prog_%d.txt
+    ===== VERTEX =====\n
+    \n===== FRAGMENT =====\n
+    [remote] wrote %s\n
+8100f7e5 size 580
+    glBindVertexArray
+    glBindFramebuffer
+    glClear
+    glFlush
+    glMapBufferRange
+    glUnmapBuffer
+    glFrontFace
+    glUseProgram
+    glBindTexture
+    glVertexAttribPointer
+    glUniform4fv
+    glUniformMatrix4fv
+    glUniform1i
+    glEnable
+    glDisable
+    glViewport
+    glTexParameteri
+    glGetIntegerv
+    glBlendFuncSeparate
+    glDepthMask
+    glColorMask
+    glEnableVertexAttribArray
+    glDisableVertexAttribArray
+    glUniform1fv
+    glUniform2fv
+    glUniform3fv
+    glUniformMatrix3fv
+    glGetUniformLocation
+    glReadPixels
+    glActiveTexture
+    glDepthFunc
+    glBlendFunc
+    glStencilFunc
+    glStencilOp
+    glStencilMask
+    glUniform1iv
+    glStencilFuncSeparate
+    glStencilOpSeparate
+8100fb81 size 192
+    [fbo] first attach of tex %u (att 0x%x)\n
+    [fbo] fb %u attach 0x%x tex %u level %d\n
+8100fc45 size 82
+    [fbo] renderbuffer fmt 0x%x %dx%d\n
+81010281 size 42
+    Object
+810102ad size 54
+    JNI RegisterNatives %s %s\n
+810102e5 size 68
+    JNI GetFieldID %s %s\n
+81010329 size 62
+    Object
+    (null method)
+    JNI NewObject %s\n
+81010369 size 26
+    JNI FindClass %s\n
+81010385 size 18
+    JNI unimplemented slot 232\n
+81010399 size 18
+    JNI unimplemented slot 231\n
+810103ad size 18
+    JNI unimplemented slot 230\n
+810103c1 size 18
+    JNI unimplemented slot 229\n
+810103d5 size 18
+    JNI unimplemented slot 228\n
+810103e9 size 18
+    JNI unimplemented slot 227\n
+810103fd size 18
+    JNI unimplemented slot 226\n
+81010411 size 18
+    JNI unimplemented slot 225\n
+81010425 size 18
+    JNI unimplemented slot 224\n
+81010439 size 18
+    JNI unimplemented slot 223\n
+8101044d size 18
+    JNI unimplemented slot 222\n
+81010461 size 18
+    JNI unimplemented slot 221\n
+81010475 size 18
+    JNI unimplemented slot 220\n
+81010489 size 18
+    JNI unimplemented slot 219\n
+8101049d size 18
+    JNI unimplemented slot 218\n
+810104b1 size 18
+    JNI unimplemented slot 217\n
+810104c5 size 18
+    JNI unimplemented slot 216\n
+810104d9 size 18
+    JNI unimplemented slot 215\n
+810104ed size 18
+    JNI unimplemented slot 214\n
+81010501 size 18
+    JNI unimplemented slot 213\n
+81010515 size 18
+    JNI unimplemented slot 212\n
+81010529 size 18
+    JNI unimplemented slot 211\n
+8101053d size 18
+    JNI unimplemented slot 210\n
+81010551 size 18
+    JNI unimplemented slot 209\n
+81010565 size 18
+    JNI unimplemented slot 208\n
+81010579 size 18
+    JNI unimplemented slot 207\n
+8101058d size 18
+    JNI unimplemented slot 206\n
+810105a1 size 18
+    JNI unimplemented slot 205\n
+810105b5 size 18
+    JNI unimplemented slot 204\n
+810105c9 size 18
+    JNI unimplemented slot 203\n
+810105dd size 18
+    JNI unimplemented slot 202\n
+810105f1 size 18
+    JNI unimplemented slot 201\n
+81010605 size 18
+    JNI unimplemented slot 200\n
+81010619 size 18
+    JNI unimplemented slot 199\n
+8101062d size 18
+    JNI unimplemented slot 198\n
+81010641 size 18
+    JNI unimplemented slot 197\n
+81010655 size 18
+    JNI unimplemented slot 196\n
+81010669 size 18
+    JNI unimplemented slot 195\n
+8101067d size 18
+    JNI unimplemented slot 194\n
+81010691 size 18
+    JNI unimplemented slot 193\n
+810106a5 size 18
+    JNI unimplemented slot 192\n
+810106b9 size 18
+    JNI unimplemented slot 191\n
+810106cd size 18
+    JNI unimplemented slot 190\n
+810106e1 size 18
+    JNI unimplemented slot 189\n
+810106f5 size 18
+    JNI unimplemented slot 188\n
+81010709 size 18
+    JNI unimplemented slot 187\n
+8101071d size 18
+    JNI unimplemented slot 186\n
+81010731 size 18
+    JNI unimplemented slot 185\n
+81010745 size 18
+    JNI unimplemented slot 184\n
+81010759 size 18
+    JNI unimplemented slot 183\n
+8101076d size 18
+    JNI unimplemented slot 182\n
+81010781 size 18
+    JNI unimplemented slot 181\n
+81010795 size 18
+    JNI unimplemented slot 180\n
+810107a9 size 18
+    JNI unimplemented slot 179\n
+810107bd size 18
+    JNI unimplemented slot 178\n
+810107d1 size 18
+    JNI unimplemented slot 177\n
+810107e5 size 18
+    JNI unimplemented slot 176\n
+810107f9 size 18
+    JNI unimplemented slot 175\n
+8101080d size 18
+    JNI unimplemented slot 174\n
+81010821 size 18
+    JNI unimplemented slot 173\n
+81010835 size 18
+    JNI unimplemented slot 172\n
+81010849 size 18
+    JNI unimplemented slot 171\n
+8101085d size 18
+    JNI unimplemented slot 170\n
+81010871 size 18
+    JNI unimplemented slot 169\n
+81010885 size 18
+    JNI unimplemented slot 168\n
+81010899 size 18
+    JNI unimplemented slot 167\n
+810108ad size 18
+    JNI unimplemented slot 166\n
+810108c1 size 18
+    JNI unimplemented slot 165\n
+810108d5 size 18
+    JNI unimplemented slot 164\n
+810108e9 size 18
+    JNI unimplemented slot 163\n
+810108fd size 18
+    JNI unimplemented slot 162\n
+81010911 size 18
+    JNI unimplemented slot 161\n
+81010925 size 18
+    JNI unimplemented slot 160\n
+81010939 size 18
+    JNI unimplemented slot 159\n
+8101094d size 18
+    JNI unimplemented slot 158\n
+81010961 size 18
+    JNI unimplemented slot 157\n
+81010975 size 18
+    JNI unimplemented slot 156\n
+81010989 size 18
+    JNI unimplemented slot 155\n
+8101099d size 18
+    JNI unimplemented slot 154\n
+810109b1 size 18
+    JNI unimplemented slot 153\n
+810109c5 size 18
+    JNI unimplemented slot 152\n
+810109d9 size 18
+    JNI unimplemented slot 151\n
+810109ed size 18
+    JNI unimplemented slot 150\n
+81010a01 size 18
+    JNI unimplemented slot 149\n
+81010a15 size 18
+    JNI unimplemented slot 148\n
+81010a29 size 18
+    JNI unimplemented slot 147\n
+81010a3d size 18
+    JNI unimplemented slot 146\n
+81010a51 size 18
+    JNI unimplemented slot 145\n
+81010a65 size 18
+    JNI unimplemented slot 144\n
+81010a79 size 18
+    JNI unimplemented slot 143\n
+81010a8d size 18
+    JNI unimplemented slot 142\n
+81010aa1 size 18
+    JNI unimplemented slot 141\n
+81010ab5 size 18
+    JNI unimplemented slot 140\n
+81010ac9 size 18
+    JNI unimplemented slot 139\n
+81010add size 18
+    JNI unimplemented slot 138\n
+81010af1 size 18
+    JNI unimplemented slot 137\n
+81010b05 size 18
+    JNI unimplemented slot 136\n
+81010b19 size 18
+    JNI unimplemented slot 135\n
+81010b2d size 18
+    JNI unimplemented slot 134\n
+81010b41 size 18
+    JNI unimplemented slot 133\n
+81010b55 size 18
+    JNI unimplemented slot 132\n
+81010b69 size 18
+    JNI unimplemented slot 131\n
+81010b7d size 18
+    JNI unimplemented slot 130\n
+81010b91 size 18
+    JNI unimplemented slot 129\n
+81010ba5 size 18
+    JNI unimplemented slot 128\n
+81010bb9 size 18
+    JNI unimplemented slot 127\n
+81010bcd size 18
+    JNI unimplemented slot 126\n
+81010be1 size 18
+    JNI unimplemented slot 125\n
+81010bf5 size 18
+    JNI unimplemented slot 124\n
+81010c09 size 18
+    JNI unimplemented slot 123\n
+81010c1d size 18
+    JNI unimplemented slot 122\n
+81010c31 size 18
+    JNI unimplemented slot 121\n
+81010c45 size 18
+    JNI unimplemented slot 120\n
+81010c59 size 18
+    JNI unimplemented slot 119\n
+81010c6d size 18
+    JNI unimplemented slot 118\n
+81010c81 size 18
+    JNI unimplemented slot 117\n
+81010c95 size 18
+    JNI unimplemented slot 116\n
+81010ca9 size 18
+    JNI unimplemented slot 115\n
+81010cbd size 18
+    JNI unimplemented slot 114\n
+81010cd1 size 18
+    JNI unimplemented slot 113\n
+81010ce5 size 18
+    JNI unimplemented slot 112\n
+81010cf9 size 18
+    JNI unimplemented slot 111\n
+81010d0d size 18
+    JNI unimplemented slot 110\n
+81010d21 size 18
+    JNI unimplemented slot 109\n
+81010d35 size 18
+    JNI unimplemented slot 108\n
+81010d49 size 18
+    JNI unimplemented slot 107\n
+81010d5d size 18
+    JNI unimplemented slot 106\n
+81010d71 size 18
+    JNI unimplemented slot 105\n
+81010d85 size 18
+    JNI unimplemented slot 104\n
+81010d99 size 18
+    JNI unimplemented slot 103\n
+81010dad size 18
+    JNI unimplemented slot 102\n
+81010dc1 size 18
+    JNI unimplemented slot 101\n
+81010dd5 size 18
+    JNI unimplemented slot 100\n
+81010de9 size 18
+    JNI unimplemented slot 99\n
+81010dfd size 18
+    JNI unimplemented slot 98\n
+81010e11 size 18
+    JNI unimplemented slot 97\n
+81010e25 size 18
+    JNI unimplemented slot 96\n
+81010e39 size 18
+    JNI unimplemented slot 95\n
+81010e4d size 18
+    JNI unimplemented slot 94\n
+81010e61 size 18
+    JNI unimplemented slot 93\n
+81010e75 size 18
+    JNI unimplemented slot 92\n
+81010e89 size 18
+    JNI unimplemented slot 91\n
+81010e9d size 18
+    JNI unimplemented slot 90\n
+81010eb1 size 18
+    JNI unimplemented slot 89\n
+81010ec5 size 18
+    JNI unimplemented slot 88\n
+81010ed9 size 18
+    JNI unimplemented slot 87\n
+81010eed size 18
+    JNI unimplemented slot 86\n
+81010f01 size 18
+    JNI unimplemented slot 85\n
+81010f15 size 18
+    JNI unimplemented slot 84\n
+81010f29 size 18
+    JNI unimplemented slot 83\n
+81010f3d size 18
+    JNI unimplemented slot 82\n
+81010f51 size 18
+    JNI unimplemented slot 81\n
+81010f65 size 18
+    JNI unimplemented slot 80\n
+81010f79 size 18
+    JNI unimplemented slot 79\n
+81010f8d size 18
+    JNI unimplemented slot 78\n
+81010fa1 size 18
+    JNI unimplemented slot 77\n
+81010fb5 size 18
+    JNI unimplemented slot 76\n
+81010fc9 size 18
+    JNI unimplemented slot 75\n
+81010fdd size 18
+    JNI unimplemented slot 74\n
+81010ff1 size 18
+    JNI unimplemented slot 73\n
+81011005 size 18
+    JNI unimplemented slot 72\n
+81011019 size 18
+    JNI unimplemented slot 71\n
+8101102d size 18
+    JNI unimplemented slot 70\n
+81011041 size 18
+    JNI unimplemented slot 69\n
+81011055 size 18
+    JNI unimplemented slot 68\n
+81011069 size 18
+    JNI unimplemented slot 67\n
+8101107d size 18
+    JNI unimplemented slot 66\n
+81011091 size 18
+    JNI unimplemented slot 65\n
+810110a5 size 18
+    JNI unimplemented slot 64\n
+810110b9 size 18
+    JNI unimplemented slot 63\n
+810110cd size 18
+    JNI unimplemented slot 62\n
+810110e1 size 18
+    JNI unimplemented slot 61\n
+810110f5 size 18
+    JNI unimplemented slot 60\n
+81011109 size 18
+    JNI unimplemented slot 59\n
+8101111d size 18
+    JNI unimplemented slot 58\n
+81011131 size 18
+    JNI unimplemented slot 57\n
+81011145 size 18
+    JNI unimplemented slot 56\n
+81011159 size 18
+    JNI unimplemented slot 55\n
+8101116d size 18
+    JNI unimplemented slot 54\n
+81011181 size 18
+    JNI unimplemented slot 53\n
+81011195 size 18
+    JNI unimplemented slot 52\n
+810111a9 size 18
+    JNI unimplemented slot 51\n
+810111bd size 18
+    JNI unimplemented slot 50\n
+810111d1 size 18
+    JNI unimplemented slot 49\n
+810111e5 size 18
+    JNI unimplemented slot 48\n
+810111f9 size 18
+    JNI unimplemented slot 47\n
+8101120d size 18
+    JNI unimplemented slot 46\n
+81011221 size 18
+    JNI unimplemented slot 45\n
+81011235 size 18
+    JNI unimplemented slot 44\n
+81011249 size 18
+    JNI unimplemented slot 43\n
+8101125d size 18
+    JNI unimplemented slot 42\n
+81011271 size 18
+    JNI unimplemented slot 41\n
+81011285 size 18
+    JNI unimplemented slot 40\n
+81011299 size 18
+    JNI unimplemented slot 39\n
+810112ad size 18
+    JNI unimplemented slot 38\n
+810112c1 size 18
+    JNI unimplemented slot 37\n
+810112d5 size 18
+    JNI unimplemented slot 36\n
+810112e9 size 18
+    JNI unimplemented slot 35\n
+810112fd size 18
+    JNI unimplemented slot 34\n
+81011311 size 18
+    JNI unimplemented slot 33\n
+81011325 size 18
+    JNI unimplemented slot 32\n
+81011339 size 18
+    JNI unimplemented slot 31\n
+8101134d size 18
+    JNI unimplemented slot 30\n
+81011361 size 18
+    JNI unimplemented slot 29\n
+81011375 size 18
+    JNI unimplemented slot 28\n
+81011389 size 18
+    JNI unimplemented slot 27\n
+8101139d size 18
+    JNI unimplemented slot 26\n
+810113b1 size 18
+    JNI unimplemented slot 25\n
+810113c5 size 18
+    JNI unimplemented slot 24\n
+810113d9 size 18
+    JNI unimplemented slot 23\n
+810113ed size 18
+    JNI unimplemented slot 22\n
+81011401 size 18
+    JNI unimplemented slot 21\n
+81011415 size 18
+    JNI unimplemented slot 20\n
+81011429 size 18
+    JNI unimplemented slot 19\n
+8101143d size 18
+    JNI unimplemented slot 18\n
+81011451 size 18
+    JNI unimplemented slot 17\n
+81011465 size 18
+    JNI unimplemented slot 16\n
+81011479 size 18
+    JNI unimplemented slot 15\n
+8101148d size 18
+    JNI unimplemented slot 14\n
+810114a1 size 18
+    JNI unimplemented slot 13\n
+810114b5 size 18
+    JNI unimplemented slot 12\n
+810114c9 size 18
+    JNI unimplemented slot 11\n
+810114dd size 18
+    JNI unimplemented slot 10\n
+810114f1 size 18
+    JNI unimplemented slot 9\n
+81011505 size 18
+    JNI unimplemented slot 8\n
+81011519 size 18
+    JNI unimplemented slot 7\n
+8101152d size 18
+    JNI unimplemented slot 6\n
+81011541 size 18
+    JNI unimplemented slot 5\n
+81011555 size 18
+    JNI unimplemented slot 4\n
+81011569 size 18
+    JNI unimplemented slot 3\n
+8101157d size 18
+    JNI unimplemented slot 2\n
+81011591 size 18
+    JNI unimplemented slot 1\n
+810115a5 size 18
+    JNI unimplemented slot 0\n
+81011761 size 954
+    Activity
+81011b6d size 52
+    File
+81011c4d size 68
+    JNI GetStaticFieldID %s %s\n
+81011c91 size 1454
+    /sdcard/Android/obb/com.t2ksports.nba2k18and
+    /data/data/com.t2ksports.nba2k18and/files
+    File
+    java.lang.Object
+    static 
+    JNI call with a null method ID from %p\n
+    getCocos2dxPackageName
+    getPackageName
+    isPermissionGranted
+    isPermissionReceived
+    loadClass
+    getName
+    getVersionCode
+    writeBytes
+    getDPI
+    getBackgroundMusicVolume
+    getEffectsVolume
+    getBoolForKey
+    getIntegerForKey
+    getFloatForKey
+    getDoubleForKey
+    getStringForKey
+    getDir
+    ux0:data/nba2k18/app_%s
+    /data/data/com.t2ksports.nba2k18and/app_%s
+    getFilesDir
+    getExternalFilesDir
+    getCacheDir
+    getExternalCacheDir
+    /data/data/com.t2ksports.nba2k18and/cache
+    getObbDir
+    getExternalStorageDirectory
+    getAbsolutePath
+    getPath
+    toString
+    getString
+    ContentResolver
+    5649544130303031
+    getApplication
+    getContentResolver
+    getClassLoader
+    getClass
+    getApplicationContext
+    JNI call %s%s %s%s -> 0x%x\n
+    JNI call %s: called again, logging muted\n
+81012715 size 82
+    OpenSL player: %u Hz, %u ch, %u bit\n
+81012865 size 362
+    slCreateEngine: silent OpenSL engine created\n
+810129e9 size 18
+    STUB called: syscall\n
+810129fd size 18
+    STUB called: X509_STORE_add_cert\n
+81012a11 size 18
+    STUB called: SSL_CTX_get_cert_store\n
+81012a25 size 18
+    STUB called: PEM_read_bio_X509\n
+81012a39 size 18
+    STUB called: BIO_new_mem_buf\n
+81012c01 size 188
+    [state] glPolygonOffset(%.3f, %.3f)\n
+81017e91 size 36
+    operator new(%u KB) failed: out of memory\n
+81017eb5 size 36
+    operator new(%u KB) failed: out of memory\n
+81017f21 size 158
+    mspace
+8101837d size 104
+    big_arena
+810186f5 size 42
+    [shot] MADE (%d)\n
+81018721 size 142
+    [shot] ball shot: chance %d (x1000) timing %u\n
+810187b5 size 96
+    [shot] user release: timing %d a %d b %d (x1000)\n
+81018819 size 152
+    [shot] timing modifier: timing %d flag %d in %d -> %d (x1000)\n
+810188b9 size 38
+    [input] game resumed\n
+810188e1 size 82
+    [input] game paused (menu joypad %d -> %d)\n
+81018935 size 88
+    [vc] stick %d %p vtable game+0x%x\n
+8101898d size 78
+    [input] game PushEvent type %d code %d (device init %d)\n
+810189dd size 82
+    [cloth] AI_UpdatePlayerCloth #%u dt %.5f\n
+81018a31 size 178
+    [idxsrc] init d %p count %d src %p copy %p lr %p (game+%x) src first %u %u %u %u\n
+81018da5 size 524
+    [idxclone] upload d %p hops %d root %p flags %04x count %u cpu %p first %u %u %u %u\n
+    [idxsrc] upload d %p count %u: copy differs from source (copy max %u, source max %u)%s\n
+     -> refreshed
+     -> left alone
+810191c9 size 760
+    DXT texture %p pixels %p-%p (%ux%u)\n
+810194c1 size 602
+    [cloth] simulation runs on thread '%s'\n
+    [cloth] last 300 cloth updates: avg %u us, worst %u us (mesh %08x, step %.4f s)\n
+    ux0:data/nba2k18/cloth_%08x.bin
+    [cloth] dumped mesh %08x: %u verts, vb %08x -> %s\n
+81019721 size 94
+    [context:%s] loading %s (RAM free %d MB)\n
+81019851 size 328
+    [context] loading %s (RAM free %d MB)\n
+    gamedata.iff
+    [input] match starting: controller mode\n
+    frontend_sync.iff
+    GooeyFrontend.iff
+    [context] %s: %u DXT textures so far\n
+    [context] %s -> %d: %u textures, %u KB of pixel data (largest %u KB)\n
+81019af5 size 258
+    async
+    [context:async] %d slots, %u KB per slot\n
+    [context:async] %d slots x %u KB capped to %d slots (%u KB)\n
+    [context:async] pool %u KB capped to %u KB\n
+    [context:async] pool %u KB (buffer %p)\n
+81019bf9 size 264
+    hook at game+0x%x skipped: found %08x %08x\n
+81019d55 size 60
+    [guard] angle actor to actor: no actor\n
+81019d91 size 54
+    [guard] angle to ball: no actor\n
+81019dc9 size 54
+    [guard] angle to basket: no actor\n
+81019ec9 size 1746
+    texture hook: %s\n
+    dxt_marks
+    [cloth] hooks: enqueue %s, player %s\n
+    upload hooks: %s %s\n
+    gamepad hooks: %s %s %s\n
+    virtual controller hook: %s\n
+    actor guards: %s %s %s\n
+8101a23b size 2
+    [prof] extra render hooks: regState %s, rtWindow %s\n
+    [idxsrc] hook: InitIndexData %s\n
+    pause hooks: %d %d\n
+    shot hooks: %d %d %d %d\n
+    render profile hooks: %d %d %d %d %d %d %d\n
+    hooks installed (context create: %s)\n
+8101a9e1 size 492
+    ux0:data/nba2k18/override2
+    [override] no %s folder\n
+    .IFF
+    [override] %s (%u KB, crc %08x)\n
+8101abcd size 780
+    .obb
+    obb_overlay
+    [override] %s is larger than the original; ignored\n
+    [override] %d of %d converted archives placed in %s\n
+8101af01 size 918
+    ux0:data/nba2k18/override2/%s
+    [override] served %u KB of %s\n
+8101b2a9 size 50
+    curl_easy_init
+    [offline] %s\n
+8101b339 size 50
+    curl_multi_init
+    [offline] %s\n
+8101b375 size 80
+    [offline] %s\n
+    request queued; completing it as offline
+8101e341 size 64
+    malloc(pspThreadData): PTE_OS_NO_RESOURCES\n
+8101e381 size 248
+    malloc(pspThreadData): PTE_OS_NO_RESOURCES\n
+    pthread
+    sceKernelCreateThread: PTE_OS_NO_RESOURCES\n
+    sceKernelCreateThread: PTE_OS_GENERAL_FAILURE: %x\n
+81024ae9 size 412
+    vgl_tex
+    Vgl_tex
+    _matrix
+    _Matrix
+    _sampler
+    matrix
+    Matrix
+    sampler
+81028515 size 592
+    vgl_tex
+    Vgl_tex
+    _matrix
+    _sampler
+    matrix
+    sampler
+8102c673 size 2
+    ux0:data/shader_cache/v%d/v/%08X-%d.gxp
+8102c9cb size 2
+    ux0:data/shader_cache/v%d/f/%08X-%016llX.gxp
+    %s\n%s
+8103797d size 204
+    Rinnegatamante
+    OpenGL ES 2.0 VitaGL
+    1.00 ES
+    SGX543MP4+
+81039355 size 82
+    ur0:data/external/libshacccg.suprx
+810393a9 size 290
+    ur0:data/external/libshacccg.suprx
+    vitaGL GC Sema Push
+    vitaGL GC Sema Pull
+    vitaGL Garbage Collector
+8104029d size 422
+    aPos
+    aNormal
+    normal
+    ambient
+    vitaGL Splashscreen Sema Push
+    vitaGL Splashscreen Sema Pull
+    vitaGL Splashscreen
+81048201 size 2628
+    ux0:data/shader_cache
+    ux0:data/shader_cache/v%d
+    ux0:data/shader_cache/v%d/v
+    ux0:data/shader_cache/v%d/f
+    position
+    u_clear_depth
+    u_clear_color
+    texcoord
+8104d3a1 size 3336
+    Vgl_tex
+    varying
+    vgl in    
+    VOUT(%s,%d);
+    COUT(%s,%d);
+    FOUT(%s,%d);
+    POUT(%s,%d);
+    gl_FrontFacing
+    (vgl_Face > 0)
+    VIN(%s, %d);
+    CIN(%s, %d);
+    FIN(%s, %d);
+8104e129 size 1746
+    Vgl_tex
+    varying
+    vgl in    
+    VOUT(%s,%d);
+    COUT(%s,%d);
+    FOUT(%s,%d);
+    POUT(%s,%d);
+    gl_FrontFacing
+    (vgl_Face > 0)
+    VIN(%s, %d);
+    CIN(%s, %d);
+    FIN(%s, %d);
+8104e801 size 1568
+    ivec
+    const
+    lowp
+    mediump
+    highp
+    static f
+    static i
+    static v
+    static m
+    static c
+    static l
+    static h
+8104ee21 size 494
+    return
+8104ef03 size 218
+     vglMul(
+8104f0e9 size 2570
+    #version
+    gl_FrontFacing
+    #extension
+    full
+    precision 
+    gl_FragData[0]
+    gl_FragColor
+    gl_PointSize
+    gl_InstanceID
+    gl_VertexID
+    gl_FrontColor
+    gl_PointCoord
+    gl_FragCoord
+    gl_FragDepth
+    gl_Color
+    varying out float gl_PointSize : PSIZE;\n
+    varying in int gl_InstanceID : INSTANCE;\n
+    varying in int gl_VertexID : INDEX;\n
+    varying out float4 gl_FrontColor : COLOR;\n
+    varying in float vgl_Face : FACE;\n
+    varying in float4 gl_FragCoord : WPOS;\n
+    varying out float gl_FragDepth : DEPTH;\n
+    varying in float2 gl_PointCoord : SPRITECOORD;\n
+    varying in float4 gl_Color : COLOR;\n
+    #define float half\n#define float2 half2\n#define float3 half3\n#define float4 half4\n#define float2x2 half2x2
+    #define VGL_IS_VERTEX_SHADER\n
+810570c1 size 622
+    cdram_mempool
+    ram_mempool
+    phycont_mempool
+    cdlg_mempool
+81057361 size 134
+    phycont_mempool
+81057dfd size 150
+    00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354
+81057e95 size 118
+    basic_string: construction from null is not valid
+81057f0d size 116
+    basic_string: construction from null is not valid
+81059f2d size 4
+    Unexpected EOF while scanning string const
+    Unexpected EOF while scanning char const
+8105a175 size 32
+    Error could not parse token, 
+     (line 
+    , file 
+8105a2ab size 24
+    basic_string::append
+8105a311 size 140
+    "%s"
+    '%s'
+    L"%s"
+    L'%s'
+    #define
+8105a817 size 18
+    basic_string::append
+8105a835 size 8
+    basic_string::append
+8105a855 size 2
+    basic_string::append
+8105a863 size 2
+    Could not open include file 
+8105a8e1 size 16
+    basic_string::append
+8105aa25 size 638
+    __FILE__
+    __LINE__
+8105acb9 size 88
+    defined
+8105ae5d size 944
+    #define
+8105b1ab size 10
+    basic_string::append
+8105b1cd size 2
+    basic_string: construction from null is not valid
+    basic_string::append
+8105b1e7 size 2
+    basic_string::append
+8105b20f size 2
+    basic_string::append
+8105b21d size 2
+    basic_string::append
+8105b245 size 2
+    basic_string::append
+8105b409 size 972
+    #define 
+8105b7ab size 14
+    basic_string::append
+8105b7c5 size 2
+    basic_string::append
+8105b7d5 size 2
+    basic_string::append
+8105b7e3 size 14
+    basic_string::append
+8105b801 size 8
+    basic_string::append
+8105b815 size 2
+    basic_string::append
+8105b829 size 2430
+    defined
+    __has_cpp_attribute
+    __has_include
+8105bbf3 size 2
+    unexpected end of line when processing defined
+    defined bad, expecting identifier
+    expected ) on defined
+    defined must specify a macro
+    Malformed __has_include
+    Weird __has_include, expected )
+    Malformed __has_cpp_attribute
+    Malformed __has_cpp_attribute, expected identifier
+    Malformed __has_cpp_attribute, expected )
+8105c17f size 32
+    basic_string::append
+8105c265 size 8
+    Weird __has_include, expected <
+8105c55d size 4788
+    __VA_ARGS__
+    Error: wrong number of arguments for function-like macro invocation
+    ## cannot be at end of line
+    # must be followed by variable
+    # must be followed by argument
+8105d869 size 26
+    basic_string::append
+8105d935 size 20
+    basic_string::append
+8105d957 size 2
+    basic_string::append
+8105da79 size 5712
+    full
+    __has_cpp_attribute
+    __has_include
+    __VA_ARGS__
+    Preprocessor directive must be first token in line
+    Malformed if block
+    Preprocessor terminated with #error: 
+    Preprocessor WARNING: %s\n
+    flatten
+    Expected (
+    Error: failed to make sense of number. Integers must be used in #line statements: 
+    Weird INCLUDE, expected <
+    Warning: redefining macro %s\n
+8105e7cf size 2
+    full
+    basic_string::append
+    flatten
+    push_macro
+    Expected (
+    Expected string
+    Expected )
+    pop_macro
+    Weird Include: string or char literal found in <filename>
+    Error in arg list
+    ... must be last argument
+    Warning: #undef used but macro not defined: %s\n
+    ICON
+    BITMAP
+    CURSOR
+    FONT
+    MESSAGETABLE
+8105f161 size 18
+    basic_string::append
+8105f17f size 20
+    basic_string::append
+8105f1bf size 8
+    basic_string::append
+8105f2fb size 2
+    basic_string::append
+8105f317 size 2
+    basic_string::append
+8105f361 size 1228
+    runaway multiline comment
+8105f86d size 3844
+    __FILE__
+    __LINE__
+    dependencies
+8105fb7f size 2
+    __DATE__
+    __TIME__
+8106038f size 2
+    flatten
+    Illegal preprocess mode: must be 'full', 'flatten', 'dependencies'
+    stdout
+81060805 size 1426
+    #define GL_ES 1
+    #define VITAGL
+81060dab size 30
+    basic_string: construction from null is not valid
+81060de3 size 18
+    basic_string: construction from null is not valid
+81061f83 size 22
+    cannot create std::deque larger than max_size()
+81062149 size 66
+    Unexpected end of line when processing IF or ELIF
+81062195 size 64
+    Unexpected end of line when processing IF or ELIF
+810621e1 size 334
+    Expected )
+    Unexpected end of line when processing IF or ELIF
+    Expected literal or unary operator
+81062331 size 10
+    Unexpected end of line when processing IF or ELIF
+81062351 size 2
+    Unexpected end of line when processing IF or ELIF
+8106236d size 174
+    Unexpected end of line when processing IF or ELIF
+81062429 size 294
+    Unexpected end of line when processing IF or ELIF
+81062523 size 12
+    Unexpected end of line when processing IF or ELIF
+81062561 size 174
+    Unexpected end of line when processing IF or ELIF
+8106261d size 760
+    Unexpected end of line when processing IF or ELIF
+81062865 size 12
+    Unexpected end of line when processing IF or ELIF
+8106289f size 2
+    Unexpected end of line when processing IF or ELIF
+810628cf size 2
+    Unexpected end of line when processing IF or ELIF
+810628ff size 2
+    Unexpected end of line when processing IF or ELIF
+81062931 size 174
+    Unexpected end of line when processing IF or ELIF
+810629ed size 274
+    Unexpected end of line when processing IF or ELIF
+81062ad3 size 12
+    Unexpected end of line when processing IF or ELIF
+81062b11 size 394
+    Unexpected end of line when processing IF or ELIF
+81062c43 size 12
+    Unexpected end of line when processing IF or ELIF
+81062c7d size 2
+    Unexpected end of line when processing IF or ELIF
+81062cb1 size 162
+    Unexpected end of line when processing IF or ELIF
+81062d61 size 278
+    Unexpected end of line when processing IF or ELIF
+81062e4b size 12
+    Unexpected end of line when processing IF or ELIF
+81062e89 size 162
+    Unexpected end of line when processing IF or ELIF
+81062f39 size 162
+    Unexpected end of line when processing IF or ELIF
+81062fe9 size 3562
+    Number invalid (underflow occurred): 
+    Error: failed to make sense of number. Integers must be used in IF or ELIF statements: 
+    Unknown or illegal node type found in processTree: 
+81063def size 22
+    Number invalid (overflow occurred): 
+8106430d size 232
+    basic_string::append
+810643f5 size 330
+    cannot create std::deque larger than max_size()
+8106455d size 100
+    ur0:/data/libshacccg.suprx
+81064631 size 200
+    <built-in>
+    main
+81064c29 size 638
+    BUFFER
+81064fdd size 3968
+    default
+    flatten
+    disable
+    push
+    unroll
+    always
+    never
+    fastmath
+    nofastmath
+    fastprecision
+    nofastprecision
+    bestprecision
+    fastint
+    nofastint
+    posinv
+    suppress
+81065f89 size 1380
+    SceShaccCg
+810661b7 size 2
+    [SceShaccCgExt  ] - %s:%d:ERROR:SceShaccCg module is not loaded\n
+    [SceShaccCgExt  ] - %s:%d:ERROR:SceShaccCg module NID is not as expected\n
+    [SceShaccCgExt  ] - %s:%d:ERROR:Failed to apply patches\n
+    sceShaccCgExtEnableExtensions
+8106eec1 size 10
+    __gnu_cxx::__concurrence_lock_error
+8106eecd size 10
+    __gnu_cxx::__concurrence_unlock_error
+8106f465 size 10
+    std::exception
+8106f471 size 10
+    std::bad_exception
+8106ff39 size 210
+    terminate called recursively\n
+    terminate called after throwing an instance of '
+    terminate called without an active exception\n
+8107000b size 74
+      what():  
+810706d1 size 100
+    0123456789
+81070825 size 72
+    basic_string::_M_create
+810708f1 size 30
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+81070e8d size 26
+    basic_string::at: __n (which is %zu) >= this->size() (which is %zu)
+81070ea9 size 26
+    basic_string::at: __n (which is %zu) >= this->size() (which is %zu)
+8107100d size 90
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::erase
+810710d1 size 176
+    basic_string::_M_replace_aux
+810711ad size 50
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::insert
+81071205 size 60
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+810712d1 size 200
+    basic_string::_M_replace
+81071399 size 64
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::assign
+81071411 size 58
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+8107148d size 50
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+810714c1 size 52
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+810714f5 size 62
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+81071535 size 62
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+81071575 size 78
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+810715c5 size 68
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+81071609 size 72
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+81071651 size 72
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+81071699 size 72
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+810716e1 size 76
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+8107172d size 88
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+81071785 size 72
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+810717cd size 72
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+81071815 size 66
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+81071859 size 70
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+810718a1 size 96
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::insert
+    basic_string::replace
+81071901 size 88
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+810719b1 size 40
+    basic_string::append
+810719d9 size 56
+    basic_string::append
+81071a11 size 56
+    basic_string::append
+81071a49 size 48
+    basic_string::append
+81071a79 size 44
+    basic_string::append
+81071aa5 size 44
+    basic_string::append
+81071ad1 size 48
+    basic_string::append
+81071b01 size 78
+    basic_string::append
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+81071b51 size 88
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::copy
+81072035 size 82
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::compare
+81072089 size 106
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::compare
+81072125 size 88
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::compare
+8107217d size 78
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::compare
+8107223b size 14
+    basic_string::append
+810722bd size 14
+    basic_string::append
+81072343 size 14
+    basic_string::append
+81072541 size 60
+    basic_string: construction from null is not valid
+8107257d size 54
+    basic_string: construction from null is not valid
+810725f1 size 58
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::basic_string
+8107262d size 72
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::basic_string
+81072675 size 72
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    string::string
+81072779 size 72
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::substr
+81072855 size 10
+    std::bad_alloc
+81072891 size 10
+    std::bad_array_new_length
+810728cd size 10
+    std::bad_cast
+81072909 size 10
+    std::bad_typeid
+81073155 size 192
+    _GLOBAL_
+    (anonymous namespace)
+810736f3 size 2
+    auto
+    decltype(auto)
+81074d55 size 808
+    string literal
+81075683 size 2
+    decltype(nullptr)
+810757f9 size 11470
+    vtable for 
+    VTT for 
+    construction vtable for 
+    -in-
+    typeinfo for 
+    this
+     requires 
+81076bbf size 2
+    decltype (
+81076f07 size 2
+    [abi:
+    {default arg#
+    auto:
+    {parm#
+     class
+81077dd7 size 2
+    new 
+    false
+    true
+810786fd size 1758
+     throw
+     _Imaginary
+81078ae7 size 2
+     __vector(
+81078ec1 size 608
+    this 
+81079125 size 710
+    {default arg#
+8107964d size 994
+    _GLOBAL_
+81079b61 size 652
+    (...
+    ...)
+81079df9 size 510
+     ... 
+8107af77 size 10
+    basic_string::_S_construct null not valid
+8107b057 size 10
+    basic_string::_S_construct null not valid
+8107b13d size 112
+    basic_string::_S_construct null not valid
+8107bb5d size 34
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+8107bd29 size 28
+    basic_string::at: __n (which is %zu) >= this->size() (which is %zu)
+8107bd55 size 90
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::copy
+8107c1d1 size 84
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::compare
+8107c225 size 110
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::compare
+8107c2c9 size 88
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::compare
+8107c321 size 80
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::compare
+8107c3dd size 112
+    basic_string::_S_create
+8107c92d size 58
+    basic_string::at: __n (which is %zu) >= this->size() (which is %zu)
+8107c969 size 54
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::erase
+8107c9f5 size 78
+    basic_string::_M_replace_aux
+8107ca65 size 56
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::insert
+8107cac9 size 62
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+8107cb95 size 172
+    basic_string::assign
+8107cc59 size 52
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::assign
+8107ccd5 size 288
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::insert
+8107ce0d size 56
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::insert
+8107ce75 size 50
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::erase
+8107d095 size 194
+    basic_string::append
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+8107d15d size 214
+    basic_string::append
+8107d291 size 160
+    basic_string::append
+8107d335 size 62
+    basic_string::resize
+8107d891 size 102
+    basic_string::_S_construct null not valid
+8107d8fd size 62
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::basic_string
+8107d93d size 78
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::basic_string
+8107d98d size 46
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::substr
+8107d9bd size 74
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::basic_string
+8107da25 size 102
+    basic_string::_S_construct null not valid
+8107dbd7 size 10
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+8107dc19 size 68
+    %s: __pos (which is %zu) > this->size() (which is %zu)
+    basic_string::replace
+8107de39 size 34
+    random_device: getentropy failed
+8107dfcd size 162
+    default
+    getentropy
+    arc4random
+    random_device::random_device(const std::string&): unsupported token
+    random_device::random_device(const std::string&): device not available
+8107e071 size 98
+    mt19937
+8107e0e1 size 68
+    basic_string: construction from null is not valid
+8107e135 size 92
+    random_device could not be read
+8107e249 size 118
+    basic_string: construction from null is not valid
+8107e435 size 10
+    generic
+8107e45d size 10
+    system
+8107e549 size 138
+    Unknown error
+810830cd size 6398
+    unknown header flags set
+    unknown compression method
+    incorrect header check
+    invalid window size
+    header crc mismatch
+    invalid block type
+    invalid stored block lengths
+    too many length or distance symbols
+    invalid code lengths set
+    invalid code -- missing end-of-block
+    invalid literal/lengths set
+    invalid distances set
+    invalid literal/length code
+    invalid distance code
+    invalid distance too far back
+    incorrect data check
+    incorrect length check
+    invalid bit length repeat
+81087689 size 10
+    1.3.2
+810876cd size 246
+    1.3.2
+81087b81 size 64
+    <fd:%d>
+81087fc9 size 64
+    out of memory
+81088069 size 164
+    %s%s%s
+810882d1 size 316
+    1.3.2
+    out of memory
+81088419 size 352
+    out of memory
+    compressed data error
+    unexpected end of file
+    internal error: inflate stream corrupt
+81088581 size 120
+    state corrupt
+810885f9 size 192
+    state corrupt
+810887a1 size 134
+    request does not fit in an int
+81088829 size 136
+    request does not fit in a size_t
+81088979 size 214
+    out of room to push characters
+81088bdd size 184
+    1.3.2
+    out of memory
+81088c95 size 350
+    internal error: deflate stream corrupt
+81088f61 size 84
+    requested length does not fit in int
+81088fb5 size 122
+    request does not fit in a size_t
+81089111 size 354
+    stalled write on gzprintf
+81089275 size 356
+    stalled write on gzprintf
+81089a01 size 3272
+    invalid literal/length code
+    invalid distance code
+    invalid distance too far back
+810903b1 size 82
+    %.3s %.3s%3d %.2d:%.2d:%.2d %d\n
+    SunMonTueWedThuFriSat
+810915dd size 140
+    app0:
+810917d9 size 614
+    app0:
+81092a29 size 86
+    fd conversion table mutex
+    tty0:
+81092a7f size 108
+    tty0:
+81093125 size 102
+    SJIS
+    EUCJP
+81093191 size 92
+    SJIS
+    EUCJP
+810931f1 size 70
+    SJIS
+    EUCJP
+81093329 size 1502
+    SJIS
+    EUCJP
+    POSIX
+    ASCII
+    ISO-8859-1
+    cjksingle
+    cjknarrow
+    cjkwide
+    UTF-8
+    UTF8
+    8859
+    ISO-8859-
+    KOI8
+    CP20866
+    CP21866
+    GEORGIAN
+    CP101
+    PT154
+    CP102
+    CP874
+81093971 size 98
+    LC_ALL
+    LANG
+81095015 size 34
+    malloc mutex
+810950d1 size 30
+    Memory allocation statistics %s\n
+810950f1 size 40
+    Memory allocation statistics %s\n
+81095119 size 486
+    poll
+81096061 size 186
+    sbrk mutex
+    Newlib heap
+810976e5 size 886
+    Success
+    Not owner
+    No such file or directory
+    No such process
+    Interrupted system call
+    I/O error
+    No such device or address
+    Arg list too long
+    Exec format error
+    Socket already connected
+    Bad file number
+    No children
+    Destination address required
+    No more processes
+    Not enough space
+    Permission denied
+    Bad address
+    Block device required
+    Device or resource busy
+    File exists
+    Cross-device link
+    No such device
+    Not a directory
+    Host is down
+    Connection already in progress
+    Is a directory
+    Invalid argument
+    Network interface is not configured
+    Connection aborted by network
+    Too many open files in system
+    File descriptor value too large
+    Not a character device
+    Text file busy
+    File too large
+    Host is unreachable
+    No space left on device
+    Not supported
+    Illegal seek
+    Read-only file system
+    Too many links
+    Broken pipe
+    Mathematics argument out of domain of function
+    Result too large
+    No message of desired type
+    Identifier removed
+    Illegal byte sequence
+    Deadlock
+    Network is unreachable
+    No lock
+    Not a stream
+    Stream ioctl timeout
+    No stream resources
+    Resource is remote
+    Virtual circuit is gone
+    Protocol error
+    Unknown protocol
+    Multihop attempted
+    Bad message
+    Function not implemented
+    Directory not empty
+    File or path name too long
+    Too many symbolic links
+    No buffer space available
+    No data
+    Address family not supported by protocol family
+    Protocol wrong type for socket
+    Socket operation on non-socket
+    Protocol not available
+    Can't send after socket shutdown
+    Connection refused
+    Connection reset by peer
+    Address already in use
+    Address not available
+    Software caused connection abort
+    Socket is not connected
+    Socket type not supported
+    Socket is already connected
+    Operation canceled
+    State not recoverable
+    Previous owner died
+    Operation not supported on socket
+    Value too large for defined data type
+    Message too long
+    Connection timed out
+81097c91 size 3232
+    %s%.*d
+    %s%0.*d
+    %.2d
+    %.2d/%.2d/%.2d
+    Y-%m-%d
+    %.3d
+    %.2d:%.2d
+    %lld
+    %.2d:%.2d:%.2d
+    %+03ld%.2ld
+8109918f size 2
+    inity
+8109ae3d size 4190
+    (null)
+    0123456789ABCDEF
+    0123456789abcdef
+    0000000000000000                0000000000000000                \n
+8109bf51 size 6708
+    (null)
+    0123456789ABCDEF
+    0123456789abcdef
+8109db4f size 2
+    e%ld
+8109f759 size 388
+    [VITASDK] FATAL: Exhausted all thread reent resources!
+8109f929 size 204
+    reent list access mutex
+8109faa1 size 882
+    %10[^0-9,+-]%n
+    %hu%n:%hu%n:%hu%n
+    M%hu%n.%hu%n.%hu%n
+    /%hu%n:%hu%n:%hu%n
+810a00e1 size 6788
+    (null)
+    0123456789ABCDEF
+    0123456789abcdef
+    0000000000000000                \n
+810a1dcf size 2
+    e%ld
+810a4609 size 298
+    alnum
+    alpha
+    blank
+    cntrl
+    digit
+    graph
+    lower
+    print
+    punct
+    space
+    upper
+    xdigit
+810a4d41 size 3622
+    Infinity
+    Balloc succeeded
+    /__w/autobuilds/autobuilds/build/newlib-prefix/src/newlib/newlib/libc/stdlib/dtoa.c
+810a6139 size 1612
+    Balloc succeeded
+    /__w/autobuilds/autobuilds/build/newlib-prefix/src/newlib/newlib/libc/stdlib/gdtoa-gethex.c
+810a6b71 size 100
+    max system bytes = %10u\n
+    system bytes     = %10u\n
+    in use bytes     = %10u\n
+810a6cd5 size 170
+    Balloc succeeded
+    /__w/autobuilds/autobuilds/build/newlib-prefix/src/newlib/newlib/libc/stdlib/mprec.c
+810a6d81 size 176
+    Balloc succeeded
+    /__w/autobuilds/autobuilds/build/newlib-prefix/src/newlib/newlib/libc/stdlib/mprec.c
+810a6f11 size 102
+    Balloc succeeded
+    /__w/autobuilds/autobuilds/build/newlib-prefix/src/newlib/newlib/libc/stdlib/mprec.c
+810a6f89 size 416
+    Balloc succeeded
+    /__w/autobuilds/autobuilds/build/newlib-prefix/src/newlib/newlib/libc/stdlib/mprec.c
+810a7129 size 190
+    Balloc succeeded
+    /__w/autobuilds/autobuilds/build/newlib-prefix/src/newlib/newlib/libc/stdlib/mprec.c
+810a71e9 size 234
+    Balloc succeeded
+    /__w/autobuilds/autobuilds/build/newlib-prefix/src/newlib/newlib/libc/stdlib/mprec.c
+810a7311 size 394
+    Balloc succeeded
+    /__w/autobuilds/autobuilds/build/newlib-prefix/src/newlib/newlib/libc/stdlib/mprec.c
+810a75d9 size 210
+    Balloc succeeded
+    /__w/autobuilds/autobuilds/build/newlib-prefix/src/newlib/newlib/libc/stdlib/mprec.c
+810a9215 size 4188
+    (null)
+    0123456789ABCDEF
+    0123456789abcdef
+810aa581 size 66
+    , function: 
+    assertion "%s" failed: file "%s", line %d%s%s\n
+810c255d size 324
+    ux0:data/nba2k18
+    ux0:data/nba2k18/sdcard
+    ux0:data/nba2k18/ext
+    /sdcard/Android/obb/com.t2ksports.nba2k18and
+    ux0:data/nba2k18/obb
+    /storage/emulated/0/Android/obb/com.t2ksports.nba2k18and
+    /sdcard/Android/data/com.t2ksports.nba2k18and
+    /storage/emulated/0/Android/data/com.t2ksports.nba2k18and
+    /data/data/com.t2ksports.nba2k18and
+    /data/user/0/com.t2ksports.nba2k18and
+    /storage/emulated/0
+810c28a9 size 24
+    issueDL
+    updatePass
+    updateStream
+    updateModel
+    freeQueue
+    opQueue
+    indexBuf
+    texUpdate
+    regState
+    rtWindow
+    glGenVertexArrays
+    glBindVertexArray
+    glDeleteVertexArrays
+    textureProjLod
+    texture2DProjLod
+    textureCubeLod
+    textureProj
+    texture2DProj
+    textureCube
+    textureLod
+    texture2DLod
+    texture2D
+    glGenVertexArraysOES
+    glBindVertexArrayOES
+    glDeleteVertexArraysOES
+    glIsVertexArrayOES
+    glIsVertexArray
+    ux0:data/nba2k18/obb/patch.37.com.t2ksports.nba2k18and.obb
+    ux0:data/nba2k18/obb/main.37.com.t2ksports.nba2k18and.obb
+    GL_AMD_compressed_ATC_texture
+    GL_ARB_fragment_shader
+    GL_ARB_framebuffer_object
+    GL_ARB_get_program_binary
+    GL_ARB_multitexture
+    GL_ARB_sampler_objects
+    GL_ARB_shading_language_100
+    GL_ARB_texture_compression
+    GL_ARB_texture_compression_rgtc
+    GL_ARB_vertex_buffer_object
+    GL_EXT_abgr
+    GL_EXT_bgra
+    GL_EXT_color_buffer_half_float
+    GL_EXT_debug_marker
+    GL_EXT_direct_state_access
+    GL_EXT_draw_instanced
+    GL_EXT_framebuffer_object
+    GL_EXT_map_buffer_range
+    GL_EXT_packed_depth_stencil
+    GL_EXT_packed_float
+    GL_EXT_read_format_bgra
+    GL_EXT_texture_compression_dxt1
+    GL_EXT_texture_compression_dxt3
+    GL_EXT_texture_compression_dxt5
+    GL_EXT_texture_compression_s3tc
+    GL_EXT_texture_env_add
+    GL_EXT_texture_env_combine
+    GL_EXT_texture_format_BGRA8888
+    GL_EXT_Cg_shader
+    GL_IMG_texture_compression_pvrtc
+    GL_IMG_user_clip_plane
+    GL_NVX_gpu_memory_info
+    GL_NV_fbo_color_attachments
+    GL_OES_compressed_ETC1_RGB8_texture
+    GL_OES_compressed_paletted_texture
+    GL_OES_depth24
+    GL_OES_framebuffer_object
+    GL_OES_get_program_binary
+    GL_OES_mapbuffer
+    GL_OES_packed_depth_stencil
+    GL_OES_rgb8_rgba8
+    GL_OES_texture_float
+    GL_OES_texture_half_float
+    GL_OES_texture_half_float_linear
+    GL_OES_texture_npot
+    GL_OES_vertex_array_object
+    GL_OES_vertex_half_float
+    GL_WIN_phong_shading
+810d9830 size 8
+    decltype(nullptr)
+    std::allocator
+    allocator
+    std::basic_string
+    basic_string
+    std::string
+    std::basic_string<char, std::char_traits<char>, std::allocator<char> >
+    std::istream
+    std::basic_istream<char, std::char_traits<char> >
+    basic_istream
+    std::ostream
+    std::basic_ostream<char, std::char_traits<char> >
+    basic_ostream
+    std::iostream
+    std::basic_iostream<char, std::char_traits<char> >
+    basic_iostream
+    alignof 
+    co_await 
+    const_cast
+    [...]=
+    delete[] 
+    dynamic_cast
+    delete 
+    operator"" 
+    new[]
+    noexcept
+    reinterpret_cast
+    sizeof...
+    static_cast
+    sizeof 
+    throw
+    throw 
+    signed char
+    bool
+    boolean
+    char
+    byte
+    double
+    long double
+    __float128
+    unsigned char
+    unsigned int
+    unsigned
+    unsigned long
+    __int128
+    unsigned __int128
+    short
+    unsigned short
+    void
+    wchar_t
+    long long
+    unsigned long long
+    decimal32
+    decimal64
+    decimal128
+    half
+    char8_t
+    char16_t
+    char32_t
+    _Float
+    std::bfloat16_t
+    NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE
+    N9__gnu_cxx24__concurrence_lock_errorE
+    N9__gnu_cxx26__concurrence_unlock_errorE
+    St9exception
+    St13bad_exception
+    N10__cxxabiv115__forced_unwindE
+    N10__cxxabiv119__foreign_exceptionE
+    N10__cxxabiv120__si_class_type_infoE
+    St9type_info
+    St9bad_alloc
+    St20bad_array_new_length
+    St8bad_cast
+    St10bad_typeid
+    St11logic_error
+    St12domain_error
+    St16invalid_argument
+    St12length_error
+    St12out_of_range
+    St13runtime_error
+    St11range_error
+    St14overflow_error
+    St15underflow_error
+    NSt3_V214error_categoryE
+    St12system_error
+    *N12_GLOBAL__N_122generic_error_categoryE
+    *N12_GLOBAL__N_121system_error_categoryE
+810dea4d size 660
+    need dictionary
+    stream end
+810dece2 size 12
+    file error
+    stream error
+    data error
+810decee size 8
+    insufficient memory
+    buffer error
+    incompatible version
+810e57f9 size 206
+    LC_ALL
+    LC_COLLATE
+    LC_CTYPE
+    LC_MONETARY
+    LC_NUMERIC
+    LC_TIME
+    LC_MESSAGES
+810e5a91 size 192
+    January
+    February
+    March
+    April
+    June
+    July
+    August
+    September
+    October
+    November
+    December
+    Sunday
+    Monday
+    Tuesday
+    Wednesday
+    Thursday
+    Friday
+    Saturday
+    %H:%M:%S
+    %m/%d/%y
+    %a %b %e %H:%M:%S %Y
+    %a %b %e %H:%M:%S %Z %Y
+    %I:%M:%S %p
+810eb600 size 24
+    SceLibRng
+    SceGxm
+    SceIofilemgr
+    SceModulemgr
+    SceCommonDialog
+    SceCtrl
+    SceLibKernel
+    SceGxmInternalForVsh
+    SceDmacmgr
+    SceAppMgrUser
+    SceShaccCg
+    SceThreadmgr
+    kubridge
+    SceNet
+    SceRtcUser
+    SceDisplay
+    SceThreadmgrCoredumpTime
+    SceDisplayUser
+    SceTouch
+    SceSysmem
+    SceVshBridge
+    SceSharedFb
+    SceProcessmgr
+    taihen
+    ScePower
