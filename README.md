@@ -5,10 +5,13 @@ way gtasa_vita runs GTA: San Andreas. It loads the game's own ARMv7 library
 from **your** copy of the APK and provides the Android pieces it expects.
 No game code or data is included here.
 
-**Status: version 0.1, untested on hardware.** It compiles and every one of
-the game's 396 system imports is accounted for, but it has never been run.
-Expect it to stop somewhere during startup the first few times. Each run
-writes `ux0:data/nba2k18/log.txt`, and that log shows what to fix next.
+**Status (December 2026):** boots, menus and Blacktop matches run on real hardware.
+**New collaborators: read [`docs/HANDOFF.md`](docs/HANDOFF.md) first.** It covers the
+current state, open bugs, the test loop and the house rules.
+
+The code in `loader/` is the November 10 snapshot. Later work is being recovered from
+the t57 build (see `recovered/`), so parts of the description below are out of date.
+Each run writes `ux0:data/nba2k18/log.txt`.
 
 ## Requirements
 
