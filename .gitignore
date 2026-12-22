@@ -1,0 +1,11 @@
+build/
+*.vpk
+*.velf
+*.so
+*.apk
+*.obb
+*.iff
+*.psp2dmp
+*.raw
+ctl/
+dumps/
