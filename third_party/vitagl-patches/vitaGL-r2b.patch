@@ -1,0 +1,302 @@
+diff --git a/source/custom_shaders.c b/source/custom_shaders.c
+index 7e7bc2f..3fda57e 100644
+--- a/source/custom_shaders.c
++++ b/source/custom_shaders.c
+@@ -41,8 +41,13 @@ char vgl_file_cache_path[256];
+ #endif
+ #endif
+ 
+-#define MAX_CUSTOM_SHADERS 2048 // Maximum number of linkable custom shaders
+-#define MAX_CUSTOM_PROGRAMS 1024 // Maximum number of linkable custom programs
++#include "utils/cache_guard.h"
++#define MAX_CUSTOM_SHADERS 4096 // Maximum number of linkable custom shaders
++#ifdef STRICT_UNIFORMS_COMPLIANCE
++#define MAX_CUSTOM_PROGRAMS 1024 // packed uniform locations use ten bits
++#else
++#define MAX_CUSTOM_PROGRAMS 2048
++#endif // // Maximum number of linkable custom programs
+ 
+ #define set_default_attrib_binding() \
+ 	uint32_t cnt = sceGxmProgramGetParameterCount(p->vshader->prog); \
+@@ -51,6 +56,7 @@ char vgl_file_cache_path[256];
+ 		SceGxmProgramParameter *param = (SceGxmProgramParameter *)ptr; \
+ 		SceGxmParameterCategory cat = sceGxmProgramParameterGetCategory(param); \
+ 		if (cat == SCE_GXM_PARAMETER_CATEGORY_ATTRIBUTE) { \
++			if (p->attr_highest_idx >= VERTEX_ATTRIBS_NUM) { SET_GL_ERROR(GL_INVALID_VALUE) } \
+ 			p->attr[p->attr_highest_idx++].regIndex = sceGxmProgramParameterGetResourceIndex(param); \
+ 		} \
+ 		ptr += 4; \
+@@ -248,8 +254,10 @@ char vgl_file_cache_path[256];
+ 			attributes[i].streamIndex = i; \
+ 		} \
+ 	} else { \
+-		attributes = cur_vao->vertex_attrib_config; \
+-		streams = cur_vao->vertex_stream_config; \
++		attributes = temp_attributes; \
++		streams = temp_streams; \
++		memcpy(attributes, cur_vao->vertex_attrib_config, p->attr_num * sizeof(*attributes)); \
++		memcpy(streams, cur_vao->vertex_stream_config, p->attr_num * sizeof(*streams)); \
+ 	}
+ 	
+ #ifdef HAVE_FFP_SHADER_SUPPORT
+@@ -723,8 +731,14 @@ void unserialize_shader(void *in, size_t sz, shader *s, GLboolean load_bindings)
+ #endif
+ 	s->size = sz - ((uintptr_t)buf - (uintptr_t)in);
+ 	s->prog = (SceGxmProgram *)vglMalloc(s->size);
+-	vgl_fast_memcpy((SceGxmProgram *)s->prog, buf, s->size);
+-	sceGxmShaderPatcherRegisterProgram(gxm_shader_patcher, s->prog, &s->id);
++    if (!s->prog) { SET_GL_ERROR(GL_OUT_OF_MEMORY) }
++    vgl_fast_memcpy((SceGxmProgram *)s->prog, buf, s->size);
++    if (sceGxmProgramCheck(s->prog) || sceGxmShaderPatcherRegisterProgram(gxm_shader_patcher, s->prog, &s->id)) {
++        vgl_free((void *)s->prog);
++        s->prog = NULL;
++        s->id = NULL;
++        SET_GL_ERROR(GL_INVALID_VALUE)
++    }
+ 	s->unif_buf_size = sceGxmProgramGetDefaultUniformBufferSize(s->prog);
+ 	if (matrix_uniforms_num) {
+ 		uint32_t *_m = (uint32_t *)in + 1;
+@@ -1036,7 +1050,12 @@ void _glMultiDrawArrays_CustomShadersIMPL(SceGxmPrimitiveType gxm_p, uint16_t *i
+ #endif
+ 
+ 	// Uploading new vertex program
+-	patch_vertex_program(p->vshader->id, attributes, p->attr_num, streams, p->attr_num, &p->vprog);
++	SceGxmVertexProgram *candidate = NULL;
++    if (vglCreateVertexProgram(p->vshader->id, attributes, p->attr_num, streams, p->attr_num, &candidate) || !candidate) {
++        vgl_error = GL_INVALID_OPERATION;
++        return;
++    }
++    p->vprog = candidate;
+ #if defined(HAVE_VERTEX_LAYOUT_CACHE) && !defined(STRICT_DRAW_COMPLIANCE) && !defined(DRAW_SPEEDHACK)
+ 	vertex_layout_cache_insert(p, VERTEX_LAYOUT_MULTI_DRAW, 0, is_packed, GL_FALSE, attributes, streams);
+ #endif
+@@ -1317,7 +1336,12 @@ GLboolean _glDrawArrays_CustomShadersIMPL(GLint first, GLsizei count, GLboolean
+ #endif
+ 
+ 	// Uploading new vertex program
+-	patch_vertex_program(p->vshader->id, attributes, p->attr_num, streams, p->attr_num, &p->vprog);
++	SceGxmVertexProgram *candidate = NULL;
++    if (vglCreateVertexProgram(p->vshader->id, attributes, p->attr_num, streams, p->attr_num, &candidate) || !candidate) {
++        vgl_error = GL_INVALID_OPERATION;
++        return GL_FALSE;
++    }
++    p->vprog = candidate;
+ #if defined(HAVE_VERTEX_LAYOUT_CACHE) && !defined(STRICT_DRAW_COMPLIANCE) && !defined(DRAW_SPEEDHACK)
+ 	vertex_layout_cache_insert(p, VERTEX_LAYOUT_ARRAYS, layout_variant, is_packed, GL_FALSE, attributes, streams);
+ #endif
+@@ -1668,7 +1692,12 @@ GLboolean _glDrawElements_CustomShadersIMPL(uint16_t *idx_buf, GLsizei count, ui
+ #endif
+ 
+ 	// Uploading new vertex program
+-	patch_vertex_program(p->vshader->id, attributes, p->attr_num, streams, p->attr_num, &p->vprog);
++	SceGxmVertexProgram *candidate = NULL;
++    if (vglCreateVertexProgram(p->vshader->id, attributes, p->attr_num, streams, p->attr_num, &candidate) || !candidate) {
++        vgl_error = GL_INVALID_OPERATION;
++        return GL_FALSE;
++    }
++    p->vprog = candidate;
+ #if defined(HAVE_VERTEX_LAYOUT_CACHE) && !defined(STRICT_DRAW_COMPLIANCE) && !defined(DRAW_SPEEDHACK)
+ 	vertex_layout_cache_insert(p, VERTEX_LAYOUT_ELEMENTS, (uint8_t)index_type, is_packed, is_full_vbo, attributes, streams);
+ #endif
+@@ -2244,19 +2273,50 @@ void glProgramBinary(GLuint prog, GLenum binaryFormat, const void *binary, GLsiz
+ 	
+ 	// Restoring bound attributes info
+ 	GLuint *b = (GLuint *)binary;
+-	p->attr_highest_idx = b[0];
+-	vgl_fast_memcpy(p->attr, &b[1], sizeof(SceGxmVertexAttribute) * VERTEX_ATTRIBS_NUM);
++	if (!b || length < (GLsizei)(sizeof(p->attr) + 3*sizeof(GLuint)) || b[0] > VERTEX_ATTRIBS_NUM) {
++        SET_GL_ERROR(GL_INVALID_VALUE)
++    }
++    // glAttachShader installs sequential defaults. Restore saved bindings AFTER it.
++    p->attr_highest_idx = 0;
+ 	GLsizei size = sizeof(GLuint) + sizeof(SceGxmVertexAttribute) * VERTEX_ATTRIBS_NUM;
+ 
+ 	// Restoring shaders
+-	GLuint vs = glCreateShader(GL_CG_VERTEX_SHADER_EXT);
++	const uint32_t available = (uint32_t)length - size;
++    uint32_t vertexBytes, fragmentBytes;
++    memcpy(&vertexBytes, (const uint8_t *)binary + size, 4);
++    if (vertexBytes < 4 || vertexBytes > available-8 || (vertexBytes & 3)) {
++        SET_GL_ERROR(GL_INVALID_VALUE)
++    }
++    memcpy(&fragmentBytes, (const uint8_t *)binary + size+4+vertexBytes, 4);
++    if (fragmentBytes < 4 || fragmentBytes > available-8-vertexBytes) {
++        SET_GL_ERROR(GL_INVALID_VALUE)
++    }
++#ifndef HAVE_GLSL_TEXTURE_SIZE
++    if (!valid_cached_shader((const uint8_t *)binary+size+4, vertexBytes) ||
++        !valid_cached_shader((const uint8_t *)binary+size+8+vertexBytes, fragmentBytes)) {
++        SET_GL_ERROR(GL_INVALID_VALUE)
++    }
++#endif
++    GLuint vs = glCreateShader(GL_CG_VERTEX_SHADER_EXT);
+ 	GLuint fs = glCreateShader(GL_CG_FRAGMENT_SHADER_EXT);
+-	uint32_t *sizeptr = (uint32_t *)((uint8_t *)binary + size);
++    if (!vs || !fs) {
++        if (vs) glDeleteShader(vs);
++        if (fs) glDeleteShader(fs);
++        SET_GL_ERROR(GL_OUT_OF_MEMORY)
++    }
++    uint32_t *sizeptr = (uint32_t *)((uint8_t *)binary + size);
+ 	glShaderBinary(1, &vs, 0, &sizeptr[1], sizeptr[0]);
+ 	sizeptr = (uint32_t *)((uint8_t *)binary + size + sizeptr[0] + sizeof(uint32_t));
+ 	glShaderBinary(1, &fs, 0, &sizeptr[1], sizeptr[0]);
++    if (!shaders[vs-1]->prog || !shaders[fs-1]->prog) {
++        glDeleteShader(vs);
++        glDeleteShader(fs);
++        SET_GL_ERROR(GL_INVALID_OPERATION)
++    }
+ 	glAttachShader(prog, vs);
+ 	glAttachShader(prog, fs);
++    p->attr_highest_idx = b[0];
++    vgl_fast_memcpy(p->attr, &b[1], sizeof(p->attr));
+ 
+ 	// Linking program and marking for deletion temporary shaders
+ 	glLinkProgram(prog);
+@@ -2611,7 +2671,11 @@ void glLinkProgram(GLuint progr) {
+ 		SceGxmProgramParameter *param = (SceGxmProgramParameter *)ptr;
+ 		SceGxmParameterCategory cat = sceGxmProgramParameterGetCategory(param);
+ 		if (cat == SCE_GXM_PARAMETER_CATEGORY_ATTRIBUTE) {
+-			p->attr_num++;
++			if (p->attr_num >= VERTEX_ATTRIBS_NUM) {
++                p->status = PROG_UNLINKED;
++                SET_GL_ERROR(GL_INVALID_VALUE)
++            }
++            p->attr_num++;
+ 		} else if (cat == SCE_GXM_PARAMETER_CATEGORY_SAMPLER || (cat == SCE_GXM_PARAMETER_CATEGORY_UNIFORM && sceGxmProgramParameterGetContainerIndex(param) == UBOS_NUM)) {
+ 			p->vert_uniforms_num++;
+ 		} else if (cat == SCE_GXM_PARAMETER_CATEGORY_UNIFORM_BUFFER) {
+@@ -3645,10 +3709,17 @@ void glBindAttribLocation(GLuint prog, GLuint index, const GLchar *name) {
+ 	program *p = &progs[prog - 1];
+ 	
+ 	// If we use VGL_MODE_POSTPONED, we perform attributes binding in glLinkProgram
+-	if (glsl_sema_mode == VGL_MODE_POSTPONED && p->vshader->is_glsl) {
+-		if (!p->glsl_attr_map)
++	if (index >= VERTEX_ATTRIBS_NUM || !name || !p->vshader) {
++        SET_GL_ERROR(GL_INVALID_VALUE)
++    }
++    if (glsl_sema_mode == VGL_MODE_POSTPONED && p->vshader->is_glsl) {
++        if (p->num_glsl_attr >= VERTEX_ATTRIBS_NUM || strlen(name) >= sizeof(p->glsl_attr_map[0].name)) {
++            SET_GL_ERROR(GL_INVALID_VALUE)
++        }
++        if (!p->glsl_attr_map)
+ 			p->glsl_attr_map = vglMalloc(sizeof(attr_mapping) * VERTEX_ATTRIBS_NUM);
+-		p->glsl_attr_map[p->num_glsl_attr].idx = index;
++		if (!p->glsl_attr_map) { SET_GL_ERROR(GL_OUT_OF_MEMORY) }
++        p->glsl_attr_map[p->num_glsl_attr].idx = index;
+ 		strcpy(p->glsl_attr_map[p->num_glsl_attr++].name, name);
+ 		return;
+ 	}
+@@ -4043,3 +4114,16 @@ void vglShaderGxpBinary(GLsizei count, const GLuint *handles, const void *binary
+ 	sceGxmShaderPatcherRegisterProgram(gxm_shader_patcher, s->prog, &s->id);
+ 	s->unif_buf_size = sceGxmProgramGetDefaultUniformBufferSize(s->prog);
+ }
++
++// Port recovery: restore the vertex semantic map before compiling its partner.
++void vglPairPrepare(GLuint handle) {
++    extern binds_map glsl_bindings_map;
++    shader *vs = handle && handle <= MAX_CUSTOM_SHADERS ? shaders[handle - 1] : NULL;
++    if (vs && vs->type == GL_VERTEX_SHADER && vs->prog) {
++        glsl_bindings_map = vs->semantics;
++        glsl_is_first_shader = GL_FALSE;
++    } else {
++        memset(&glsl_bindings_map, 0, sizeof(glsl_bindings_map));
++        glsl_is_first_shader = GL_TRUE;
++    }
++}
+diff --git a/source/utils/cache_guard.h b/source/utils/cache_guard.h
+new file mode 100644
+index 0000000..30845ad
+--- /dev/null
++++ b/source/utils/cache_guard.h
+@@ -0,0 +1,16 @@
++#pragma once
++#include <stdint.h>
++#include <string.h>
++
++// The port serializes a matrix index list followed by a word-aligned GXP.
++static inline int valid_cached_shader(const void *blob, uint32_t size) {
++    if (!blob || size < 16) return 0;
++    uint32_t matrices, declared;
++    memcpy(&matrices, blob, 4);
++    if (matrices > (size-16)/4) return 0;
++    uint32_t skip = 4+4*matrices;
++    const uint8_t *p = (const uint8_t *)blob+skip;
++    memcpy(&declared,p+8,4);
++    return !memcmp(p,"GXP\0",4) && declared>=12 && declared<=size-skip &&
++           size-skip-declared<4;
++}
+diff --git a/source/utils/glsl_utils.c b/source/utils/glsl_utils.c
+index a9e8aca..fe404c3 100644
+--- a/source/utils/glsl_utils.c
++++ b/source/utils/glsl_utils.c
+@@ -1640,6 +1640,8 @@ void glsl_translator_process(shader *s) {
+ }
+ 
+ void glsl_translator_set_process(shader *vs, shader *fs) {
++    extern void vglPairPrepare(GLuint);
++    if (!fs->prog) vglPairPrepare(vs->slot + 1);
+ 	if (vs->prog || fs->prog) {
+ 		glsl_is_first_shader = GL_FALSE;
+ 		if (vs->prog) {
+diff --git a/source/utils/gxm_utils.c b/source/utils/gxm_utils.c
+index b667a6f..90c9f7e 100644
+--- a/source/utils/gxm_utils.c
++++ b/source/utils/gxm_utils.c
+@@ -23,6 +23,7 @@
+ #include "../shared.h"
+ #include <stdio.h>
+ #include <stddef.h>
++#include "vertex_guard.h"
+ 
+ #define XXH_INLINE_ALL
+ #define XXH_memcpy vgl_fast_memcpy
+@@ -124,7 +125,9 @@ int vglCreateVertexProgram(SceGxmShaderPatcherId id, const SceGxmVertexAttribute
+ 	vgl_vcache_stats.calls_num++;
+ #endif
+ 
+-	// First check if last used vertex program matches
++	if (!prog || !id || !gxm_shader_patcher || !valid_vertex_layout(attr, attr_num, stream, stream_num))
++        return SCE_GXM_ERROR_INVALID_VALUE;
++    // First check if last used vertex program matches
+ 	if (vertex_program_cache_mru_valid && vertex_program_is_mru(&vertex_program_cache_mru, id, attr, attr_num, stream, stream_num)) {
+ 		*prog = vertex_program_cache_mru.prog;
+ #ifdef HAVE_PROFILING
+@@ -188,7 +191,18 @@ int vglCreateVertexProgram(SceGxmShaderPatcherId id, const SceGxmVertexAttribute
+ #ifdef HAVE_PROFILING
+ 	vgl_vcache_stats.gen_calls++;
+ #endif
+-	int r = sceGxmShaderPatcherCreateVertexProgram(gxm_shader_patcher, id, attr, attr_num, stream, stream_num, prog);
++	// Keep a marker and the submitted layout in the render thread stack while
++    // GXM is running. An exception bypasses ordinary return-code logging.
++    volatile uint32_t trace[5] = {0x32585056, (uint32_t)id, attr_num, stream_num, (uint32_t)key};
++    __asm__ volatile("" : : "r"(trace), "r"(&data) : "memory");
++    int r = sceGxmShaderPatcherCreateVertexProgram(gxm_shader_patcher, id, attr, attr_num, stream, stream_num, prog);
++    __asm__ volatile("" : : "r"(trace), "r"(&data) : "memory");
++    trace[0] = 0;
++    if (r || !*prog) {
++        static unsigned failures;
++        if (failures++ < 12) sceClibPrintf("[vertex] patch failed id %p attr %u stream %u result %x\n", id, attr_num, stream_num, r);
++        return r ? r : SCE_GXM_ERROR_INVALID_VALUE;
++    }
+ 	if (!r) {
+ 		uint32_t slot = VERTEX_PROGRAM_CACHE_WAYS;
+ 		for (uint32_t i = 0; i < VERTEX_PROGRAM_CACHE_WAYS; i++) {
+diff --git a/source/utils/vertex_guard.h b/source/utils/vertex_guard.h
+new file mode 100644
+index 0000000..1c23682
+--- /dev/null
++++ b/source/utils/vertex_guard.h
+@@ -0,0 +1,12 @@
++#pragma once
++// The host tests supply matching minimal descriptors and GXM limits.
++static inline int valid_vertex_layout(const SceGxmVertexAttribute *a, unsigned na,
++                                      const SceGxmVertexStream *s, unsigned ns) {
++    if (na > SCE_GXM_MAX_VERTEX_ATTRIBUTES || ns > SCE_GXM_MAX_VERTEX_STREAMS ||
++        (na && !a) || (ns && !s)) return 0;
++    for (unsigned i=0; i<na; ++i) {
++        if (a[i].streamIndex >= ns || a[i].regIndex == 0xDEAD ||
++            !a[i].componentCount || a[i].componentCount > 4) return 0;
++    }
++    return 1;
++}
