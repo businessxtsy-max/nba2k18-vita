@@ -9,3 +9,9 @@ Use Python 3.10 or newer. These tools run offline. Keep logs, game archives, and
 5. Check the device's active override against the local input before testing a single archive. Keep a backup. Compare geometry, lighting, court markings, the per-archive pixel log and free memory under the same camera. Stop on visual corruption. Restore the original between trials.
 
 The tool preserves the decompressed GPU section byte for byte. Its skipped-byte estimate only describes the mip levels excluded by the changed descriptors. Runtime savings depend on the loader. No reduction in the size of the decompressed arena allocation is expected.
+
+## Optional menu trial
+
+With Pillow 13 available, run `python3 tools/menu_memory.py /path/to/override_v8/out`. The tool only accepts the known v8 frontend_sync archive and does not write files by default. Use `--out /path/to/separate-folder` to produce a trial. The default halves eight square 512-pixel BC3 images. The optional `--minimum 256` also halves 65 square 256-pixel images. The decompressed graphics section shrinks by 1.5 or 4.55 MiB respectively. Check menu readability, player selection and MyCareer screens before evaluating gameplay. Only compare one change at a time.
+
+The heap report distinguishes C heap usage, largest free arena block and video memory. Whole-MB values are coarse and periodic samples can miss short peaks. Check whether frontend_sync is still resident at match load before counting any savings toward the 5v5 budget.

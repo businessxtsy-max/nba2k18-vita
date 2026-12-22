@@ -7,6 +7,7 @@ def analyze(file, focus=None):
     print(file.name)
     assets={}
     beats=[]
+    heaps=[]
     busy=[]
     stalls=[]
     errors=[]
@@ -30,6 +31,9 @@ def analyze(file, focus=None):
             pending.discard(name)
             if int(m[2]): assets[name]=max(assets.get(name,0),int(m[3]))
             else: errors.append((i,line))
+        heap=re.search(r'C heap: (\d+) MB in use, (\d+) MB free; big arena (\d+) MB used \(peak (\d+)\), largest free (\d+) MB', line)
+        if heap:
+            heaps.append((i,*map(int,heap.groups())))
         m=re.search(r'heartbeat (\d+)s: (\d+) frames drawn, RAM free (\d+) MB, vitaGL free: RAM (\d+) MB, video RAM (\d+) MB',line)
         if m: beats.append(tuple(map(int,m.groups())))
         m=re.search(r'per frame: (\d+) ms total, (\d+) draws \((\d+) us in draw calls',line)
@@ -43,6 +47,12 @@ def analyze(file, focus=None):
         return
     if first_line: print('From matching load at line',first_line,'through end of log')
     if last_load: print('Last load started at line',*last_load)
+    if heaps:
+        peak=max(heaps,key=lambda sample:sample[1])
+        smallest=min(heaps,key=lambda sample:sample[5])
+        print('Peak sampled C heap in use',peak[1],'MB with',peak[2],'MB free at line',peak[0])
+        print('Smallest reported contiguous arena space',smallest[5],'MB at line',smallest[0])
+        print('Maximum sampled arena use',max(h[3] for h in heaps),'MB')
     if beats:
         print('First free MB sample (RAM, vitaGL RAM, video)',*beats[0][2:])
         for idx,label in [(2,'RAM'),(4,'video RAM')]:
