@@ -9,3 +9,4 @@ build/
 *.raw
 ctl/
 dumps/
+vita.env
